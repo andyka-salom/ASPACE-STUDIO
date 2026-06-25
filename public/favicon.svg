@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40">
+  <rect width="40" height="40" fill="#000"/>
+  <polygon points="20,8 34,32 6,32" fill="none" stroke="white" stroke-width="2.5"/>
+  <line x1="20" y1="20" x2="20" y2="32" stroke="white" stroke-width="2.5"/>
+</svg>
